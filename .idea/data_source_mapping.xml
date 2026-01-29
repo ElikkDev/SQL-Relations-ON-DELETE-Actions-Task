@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/bc88073c-65bd-44fc-8a4d-c4df963046b4/Relations.sql" value="bc88073c-65bd-44fc-8a4d-c4df963046b4" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/bc88073c-65bd-44fc-8a4d-c4df963046b4/Tables.sql" value="bc88073c-65bd-44fc-8a4d-c4df963046b4" />
+    <file url="file://$PROJECT_DIR$/SQL Relations &amp; ON DELETE Actions Task.sql" value="bc88073c-65bd-44fc-8a4d-c4df963046b4" />
+  </component>
+</project>
